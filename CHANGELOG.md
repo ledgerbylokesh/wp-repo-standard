@@ -2,6 +2,10 @@
 
 Written by the release workflow: one entry per release, one line per issue it closed.
 
+## 1.1.20 (2026-11-28)
+
+* Pin the standard to boilerplate main after #121 and #123 (#80)
+
 ## 1.1.19 (2026-11-28)
 
 * submit: go-live steps after WordPress.org approval (#76)
