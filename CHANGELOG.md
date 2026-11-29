@@ -2,6 +2,10 @@
 
 Written by the release workflow: one entry per release, one line per issue it closed.
 
+## 1.1.23 (2026-11-29)
+
+* Use the boilerplate's release:skip fix for .distignore-only commits (#88)
+
 ## 1.1.22 (2026-11-29)
 
 * release: changelog:skip still ships a version, and issue numbers can't be left out (#82)
